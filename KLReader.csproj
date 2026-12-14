@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>KLReader</RootNamespace>
+    <AssemblyName>KLReader</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <SatelliteResourceLanguages>zh-Hans</SatelliteResourceLanguages>
+
+    <!--
+      主显示器是 125% 缩放，WinForms 设计器本身只认 96 DPI，
+      不设这个属性时打开设计器会提示“请考虑在非 DPI 感知模式下打开 WinForms 设计器”，
+      复杂窗体还会直接报 E_FAIL 加载失败。
+      设为 true 让设计器进程按 100% 渲染，不影响程序运行时的 DPI 行为（app.manifest 里仍是 PerMonitorV2）。
+      出处：https://learn.microsoft.com/zh-cn/dotnet/framework/winforms/disable-dpi-awareness-visual-studio
+    -->
+    <ForceDesignerDpiUnaware>true</ForceDesignerDpiUnaware>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- 示例模型文件：编译时复制到输出目录，程序启动会自动填入 -->
+    <None Update="KL.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <!-- 测试3 物理性能卡片配置：随程序发布，可编辑后重新点「测试3」生效 -->
+    <None Update="t3_physical.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="resource\niica.xsd">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="resource\help.html">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

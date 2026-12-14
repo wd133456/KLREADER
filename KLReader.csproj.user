@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="BufferedDataGridView.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="CountInputForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Ntest\AboutForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Ntest\AccessTestForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Ntest\HelpForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Ntest\ManualIpForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Ntest\ModelGenerateForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Ntest\ModelValidateForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Ntest\NicSelectForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Ntest\NtpConfigForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Ntest\PortSelectForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Ntest\RecordsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="RawFrameForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

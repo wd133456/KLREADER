@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified" attributeFormDefault="unqualified">
+  <xs:element name="Device">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="DataPoints" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Point" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:attribute name="Tag" type="xs:string" use="required"/>
+                  <xs:attribute name="Set" type="xs:string"/>
+                  <xs:attribute name="Desc" type="xs:string"/>
+                  <xs:attribute name="Address" type="xs:integer" use="required"/>
+                  <xs:attribute name="Length" type="xs:integer" use="required"/>
+                  <xs:attribute name="Type" type="xs:string"/>
+                  <xs:attribute name="RW" type="xs:string"/>
+                  <xs:attribute name="Unit" type="xs:string"/>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+      <xs:attribute name="Name" type="xs:string"/>
+    </xs:complexType>
+  </xs:element>
+  <!-- NIICA 设备信息模型（NTEST-NIICA 生成的 KL.xml 使用此根元素） -->
+  <xs:element name="NIICADEVICE">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:any namespace="##any" processContents="lax"/>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

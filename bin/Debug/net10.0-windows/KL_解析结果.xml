@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<KLModel Source="KL.xml" GeneratedAt="2026-11-28 17:42:09" Count="26">
+  <Attribute TAG="INSTALL_INFO_STATION_ID" Set="CONFIG" Description="工位号" Address="40001" Length="16" DataType="STRING" Access="RW" Unit="NA" />
+  <Attribute TAG="INSTALL_DATE" Set="CONFIG" Description="安装日期" Address="40017" Length="4" DataType="STRING" Access="RW" Unit="NA" />
+  <Attribute TAG="DEVICE_TYPE_ID" Set="STATIC" Description="型号" Address="40051" Length="16" DataType="STRING" Access="RO" Unit="NA" />
+  <Attribute TAG="MANUFACTURER_ID" Set="STATIC" Description="制造商ID" Address="40201" Length="2" DataType="STRING" Access="RO" Unit="NA" />
+  <Attribute TAG="MANUFACTURER_NAME" Set="STATIC" Description="制造商名称" Address="40203" Length="18" DataType="STRING" Access="RO" Unit="NA" />
+  <Attribute TAG="DEVICE_SERIAL_NUMBER" Set="STATIC" Description="设备序列号" Address="40221" Length="4" DataType="STRING" Access="RO" Unit="NA" />
+  <Attribute TAG="SELF_DIAGNOSE_FAULT_CODE1" Set="DIAGNOSTIC" Description="故障码1" Address="40501" Length="2" DataType="UINT32" Access="RO" Unit="NA" />
+  <Attribute TAG="FAULT_CODE2" Set="DIAGNOSTIC" Description="故障码2" Address="40503" Length="2" DataType="UINT32" Access="RO" Unit="NA" />
+  <Attribute TAG="FAULT_CODE3" Set="DIAGNOSTIC" Description="故障码3" Address="40505" Length="2" DataType="UINT32" Access="RO" Unit="NA" />
+  <Attribute TAG="FAULT_CODE1_DURATION" Set="DIAGNOSTIC" Description="故障码1累计时长" Address="40507" Length="2" DataType="FLOAT32" Access="RO" Unit="NA" />
+  <Attribute TAG="FAULT_CODE2_DURATION" Set="DIAGNOSTIC" Description="故障码2累计时长" Address="40509" Length="2" DataType="FLOAT32" Access="RO" Unit="NA" />
+  <Attribute TAG="FAULT_CODE3_DURATION" Set="DIAGNOSTIC" Description="故障码3累计时长" Address="40511" Length="2" DataType="FLOAT32" Access="RO" Unit="NA" />
+  <Attribute TAG="FAULT_SAFETY_VALUE_TYPE" Set="CONFIG" Description="故障安全值类型" Address="40513" Length="2" DataType="UINT32" Access="RW" Unit="NA" />
+  <Attribute TAG="FAULT_SAFETY_VALUE" Set="CONFIG" Description="故障安全值" Address="40515" Length="2" DataType="FLOAT32" Access="RW" Unit="NA" />
+  <Attribute TAG="SIMULATION_CONSTANT_VALUE" Set="CONFIG" Description="恒定仿真值" Address="40651" Length="2" DataType="FLOAT32" Access="RW" Unit="Pa" />
+  <Attribute TAG="SIMULATION_STATUS" Set="CONFIG" Description="仿真状态" Address="40653" Length="2" DataType="UINT32" Access="RW" Unit="NA" />
+  <Attribute TAG="USER_FACTORY_MODE" Set="CONFIG" Description="用户模式或工厂模式" Address="40751" Length="2" DataType="UINT32" Access="RW" Unit="NA" />
+  <Attribute TAG="TEMPERATURE_DIAPHRAGM" Set="PROCESS" Description="膜盒温度" Address="40801" Length="2" DataType="FLOAT32" Access="RO" Unit="℃" />
+  <Attribute TAG="TRANSMITTER_TEMPERATURE" Set="PROCESS" Description="变送器温度" Address="40803" Length="2" DataType="FLOAT32" Access="RO" Unit="℃" />
+  <Attribute TAG="MEASURE_VALUE_MAX" Set="PROCESS" Description="测量值的最大值" Address="40893" Length="2" DataType="FLOAT32" Access="RO" Unit="Pa" />
+  <Attribute TAG="MEASURE_VALUE_MIN" Set="PROCESS" Description="测量值的最小值" Address="40895" Length="2" DataType="FLOAT32" Access="RO" Unit="Pa" />
+  <Attribute TAG="MEASURE_VALUE_PERCENT" Set="PROCESS" Description="测量值百分比（即相对测量值）" Address="40901" Length="2" DataType="FLOAT32" Access="RO" Unit="%" />
+  <Attribute TAG="MEASURE_VALUE_ABSOLUTE" Set="PROCESS" Description="测量值（即绝对测量值）" Address="40903" Length="2" DataType="FLOAT32" Access="RO" Unit="Pa" />
+  <Attribute TAG="P1_RAW_DATA_CA" Set="PROCESS" Description="Ca" Address="40911" Length="2" DataType="UINT32" Access="RO" Unit="NA" />
+  <Attribute TAG="P1_RAW_DATA_CB" Set="PROCESS" Description="Cb" Address="40913" Length="2" DataType="UINT32" Access="RO" Unit="NA" />
+  <Attribute TAG="P1_RAW_DATA_CR" Set="PROCESS" Description="Cr" Address="40915" Length="2" DataType="UINT32" Access="RO" Unit="NA" />
+</KLModel>

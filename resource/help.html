@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>KLReader 使用说明</title>
+  <style>
+    body { font-family: "Microsoft YaHei", sans-serif; max-width: 980px; margin: 0 auto; padding: 24px; color: #24303f; line-height: 1.7; }
+    h1 { text-align: center; color: #1565c0; border-bottom: 2px solid #90caf9; padding-bottom: 12px; }
+    h2 { color: #1565c0; border-left: 4px solid #42a5f5; padding-left: 10px; margin-top: 28px; }
+    li { margin-bottom: 6px; }
+    .card { background: #f5f8fc; border-radius: 6px; padding: 12px 18px; margin: 12px 0; }
+  </style>
+</head>
+<body>
+  <h1>KLReader - 仪表测试工具</h1>
+  <div class="card">版本 2.5.0。本软件用于仪表接入测试、信息模型生成与校验、数据读写与性能测试。</div>
+
+  <h2>文件</h2>
+  <ul>
+    <li>新建：打开一个独立子窗口，可同时测试多台仪表。</li>
+    <li>打开 / 保存 / 另存为：读写 .ncg 仪表配置。</li>
+    <li>测试记录：查看、导出 CSV、清空测试 1 / 2 / 3 的历史记录。</li>
+    <li>退出：关闭程序。</li>
+  </ul>
+
+  <h2>模型</h2>
+  <ul>
+    <li>生成信息模型：选择 Excel 模板，生成 XML 与 NDD 文件；可从页面直接生成模板。</li>
+    <li>校验信息模型：按 XSD 与深度规则校验 XML / NDD，显示总体结论与明细。</li>
+    <li>校验保存 XML：校验当前模型后，把结论以注释形式写入 XML 首行下方并保存。</li>
+  </ul>
+
+  <h2>测试</h2>
+  <ul>
+    <li>仪表接入测试：DHCP、IP 扫描、手动输入、被动监听、PING、mDNS、20 项综合探测与报告导出。</li>
+    <li>测试 1（数据遍历）：按设备描述文件逐点读取，可导出 PDF。</li>
+    <li>测试 2（读写性能）：循环读写或确定性周期读写，可导出 PDF。</li>
+    <li>测试 3（物理性能）：按次数循环读取物理量，统计均值/极值/标准差，可导出 PDF。</li>
+  </ul>
+
+  <h2>帮助</h2>
+  <ul>
+    <li>使用说明：打开本文档。</li>
+    <li>关于：查看版本与日志目录。</li>
+  </ul>
+
+  <h2>运行要求</h2>
+  <ul>
+    <li>Windows 10 / 11 x64；DHCP、ICMP 与抓包需要管理员权限。</li>
+    <li>被动监听与 PROFINET DCP 探测需要 Npcap；测试 3 需要 VID:PID 0483:5740 的测试设备串口。</li>
+    <li>测试网络须与生产网络隔离。</li>
+  </ul>
+</body>
+</html>

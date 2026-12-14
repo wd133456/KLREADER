@@ -1,0 +1,6 @@
+{
+  "PoolStart": "",
+  "PoolEnd": "",
+  "LeaseSeconds": 3600,
+  "ConflictCheckSeconds": 3
+}

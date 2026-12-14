@@ -1,0 +1,32 @@
+[15:13:00] 校验信息模型 D:\11\user\PROJECT\读仪表\KLReader\bin\Debug\net10.0-windows\KL.xml：不通过（XSD 校验未通过）
+[16:14:21] 校验信息模型 C:\Users\pc\AppData\Local\Temp\klreader_model_sample.xml：通过且符合通用信息模型（T0）
+[16:16:06] 校验信息模型 C:\Users\pc\AppData\Local\Temp\klreader_model_sample.xml：通过且符合通用信息模型（T0）
+[16:45:12] 加载 Excel 模型源：D:\11\user\PROJECT\读仪表\图表.xlsx
+[16:45:49] 校验信息模型 C:\Users\pc\AppData\Local\Temp\klreader_model_sample.xml：通过且符合通用信息模型（T0）
+[16:46:06] 校验信息模型 D:\11\user\PROJECT\读仪表\KLReader\KL.xml：不通过（XSD 校验未通过）
+[16:52:46] 校验信息模型 C:\Users\pc\AppData\Local\Temp\klreader_model_sample.xml：通过且符合通用信息模型（T0）
+[16:52:59] 校验信息模型 D:\11\user\PROJECT\读仪表\KLReader\KL.xml：不通过（XSD 校验未通过）
+[17:29:49] 加载 Excel 模型源：D:\11\user\PROJECT\读仪表\图表.xlsx
+[17:30:19] 校验信息模型 C:\Users\pc\AppData\Local\Temp\klreader_model_sample.xml：通过，但有 1 条警告
+[17:30:34] 校验信息模型 D:\11\user\PROJECT\读仪表\KLReader\KL.xml：通过，但有 1 条警告
+[17:30:37] 校验信息模型 D:\11\user\PROJECT\读仪表\KLReader\KL.xml：通过，但有 1 条警告
+[17:30:38] 校验信息模型 D:\11\user\PROJECT\读仪表\KLReader\KL.xml：通过，但有 1 条警告
+[17:30:38] 校验信息模型 D:\11\user\PROJECT\读仪表\KLReader\KL.xml：通过，但有 1 条警告
+[17:31:13] 校验信息模型 C:\Users\pc\AppData\Local\Temp\klreader_model_sample.xml：通过，但有 1 条警告
+[17:32:29] PING 测试：2/3 在线
+[17:32:38] mDNS 测试完成：2/3
+[17:33:18] 综合测试 192.168.124.1：支持 2/20 项
+[17:34:01] 打开使用说明：D:\11\user\PROJECT\读仪表\KLReader\bin\Debug\net10.0-windows\resource\help.html
+[17:40:12] 校验信息模型 C:\Users\pc\AppData\Local\Temp\klreader_model_sample.xml：通过，但有 1 条警告
+[17:40:22] 校验信息模型 D:\11\user\PROJECT\读仪表\netst生成.xml：不通过（XSD 校验未通过）
+[17:44:25] 校验信息模型 C:\Users\pc\AppData\Local\Temp\klreader_model_sample.xml：通过，但有 1 条警告
+[18:43:34] 加载 Excel 模型源：D:\11\user\PROJECT\读仪表\图表.xlsx
+[18:44:07] 校验信息模型 C:\Users\pc\AppData\Local\Temp\klreader_model_sample.xml：通过，但有 1 条警告
+[18:44:16] 校验信息模型 D:\11\user\PROJECT\读仪表\kl生成l.xml：通过，但有 1 条警告
+[18:44:19] 校验信息模型 D:\11\user\PROJECT\读仪表\kl生成l.xml：通过，但有 1 条警告
+[18:45:24] 校验信息模型 D:\11\user\PROJECT\读仪表\KLReader\KL.xml：通过，但有 1 条警告
+[18:45:34] 内置 DHCP 服务启动成功
+[18:45:42] DHCP 服务已停止
+[18:50:28] PING 测试：20/21 在线
+[18:51:41] mDNS 测试完成：1/21
+[18:52:59] 综合测试 202.101.48.65：支持 3/20 项

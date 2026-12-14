@@ -1,0 +1,257 @@
+﻿using System.Drawing;
+using System.Windows.Forms;
+namespace KLReader.Ntest
+{
+    partial class ModelGenerateForm
+    {
+        private System.ComponentModel.IContainer components = null;
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && components != null) components.Dispose();
+            base.Dispose(disposing);
+        }
+        #region Windows 窗体设计器生成的代码
+        private void InitializeComponent()
+        {
+            this.root = new TableLayoutPanel();
+            this.toolbar = new FlowLayoutPanel();
+            this.sheetPanel = new Panel();
+            this.sheetFlow = new FlowLayoutPanel();
+            this.sheets = new ComboBox();
+            this.sheetLabel = new Label();
+            this.sourceRow = new FlowLayoutPanel();
+            this.lblSource = new Label();
+            this.source = new TextBox();
+            this.resultArea = new TableLayoutPanel();
+            this.guide = new Label();
+            this.result = new GroupBox();
+            this.preview = new TextBox();
+            this.status = new StatusStrip();
+            this.statusLabel = new ToolStripStatusLabel();
+            this.SuspendLayout();
+            this.root.SuspendLayout();
+            // root
+            this.root.Dock = DockStyle.Fill;
+            this.root.RowCount = 3;
+            this.root.ColumnCount = 1;
+            this.root.Padding = new Padding(10);
+            this.root.RowStyles.Add(new RowStyle(SizeType.Absolute, 118));
+            this.root.RowStyles.Add(new RowStyle(SizeType.Absolute, 44));
+            this.root.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
+            // toolbar
+            this.toolbar.Dock = DockStyle.Fill;
+            this.toolbar.FlowDirection = FlowDirection.LeftToRight;
+            this.toolbar.WrapContents = false;
+            grpSource = new Panel();
+            grpSource.Size = new Size(220, 106);
+            grpSource.Margin = new Padding(0, 0, 10, 0);
+            grpSourceFlow = new FlowLayoutPanel();
+            grpSourceFlow.Dock = DockStyle.Fill;
+            grpSourceFlow.FlowDirection = FlowDirection.LeftToRight;
+            grpSourceFlow.WrapContents = true;
+            grpSourceFlow.Padding = new Padding(2, 2, 2, 0);
+            btnBrowse = new Button();
+            btnBrowse.Text = "浏览文件";
+            btnBrowse.Size = new Size(92, 36);
+            btnBrowse.FlatStyle = FlatStyle.Flat;
+            btnBrowse.BackColor = Color.FromArgb(244, 248, 252);
+            btnBrowse.ForeColor = Color.FromArgb(36, 48, 63);
+            btnBrowse.Margin = new Padding(0, 0, 6, 2);
+            btnBrowse.FlatAppearance.BorderColor = Color.FromArgb(200, 208, 218);
+            btnBrowse.Click += BtnBrowse_Click;
+            grpSourceFlow.Controls.Add(btnBrowse);
+            btnTemplate = new Button();
+            btnTemplate.Text = "生成模板";
+            btnTemplate.Size = new Size(92, 36);
+            btnTemplate.FlatStyle = FlatStyle.Flat;
+            btnTemplate.BackColor = Color.FromArgb(244, 248, 252);
+            btnTemplate.ForeColor = Color.FromArgb(36, 48, 63);
+            btnTemplate.Margin = new Padding(0, 0, 6, 2);
+            btnTemplate.FlatAppearance.BorderColor = Color.FromArgb(200, 208, 218);
+            btnTemplate.Click += BtnTemplate_Click;
+            grpSourceFlow.Controls.Add(btnTemplate);
+            grpSourceLabel = new Label();
+            grpSourceLabel.Dock = DockStyle.Bottom;
+            grpSourceLabel.Text = "源文件";
+            grpSourceLabel.TextAlign = ContentAlignment.MiddleCenter;
+            grpSourceLabel.ForeColor = Color.FromArgb(90, 100, 112);
+            grpSourceLabel.Height = 20;
+            grpSource.Controls.AddRange(new Control[] { grpSourceFlow, grpSourceLabel });
+            grpXml = new Panel();
+            grpXml.Size = new Size(205, 106);
+            grpXml.Margin = new Padding(0, 0, 10, 0);
+            grpXmlFlow = new FlowLayoutPanel();
+            grpXmlFlow.Dock = DockStyle.Fill;
+            grpXmlFlow.FlowDirection = FlowDirection.LeftToRight;
+            grpXmlFlow.WrapContents = true;
+            grpXmlFlow.Padding = new Padding(2, 2, 2, 0);
+            btnGenXml = new Button();
+            btnGenXml.Text = "生成XML";
+            btnGenXml.Size = new Size(92, 36);
+            btnGenXml.FlatStyle = FlatStyle.Flat;
+            btnGenXml.BackColor = Color.FromArgb(244, 248, 252);
+            btnGenXml.ForeColor = Color.FromArgb(36, 48, 63);
+            btnGenXml.Margin = new Padding(0, 0, 6, 2);
+            btnGenXml.FlatAppearance.BorderColor = Color.FromArgb(200, 208, 218);
+            btnGenXml.Click += BtnGenXml_Click;
+            grpXmlFlow.Controls.Add(btnGenXml);
+            btnSaveXml = new Button();
+            btnSaveXml.Text = "保存XML";
+            btnSaveXml.Size = new Size(92, 36);
+            btnSaveXml.FlatStyle = FlatStyle.Flat;
+            btnSaveXml.BackColor = Color.FromArgb(244, 248, 252);
+            btnSaveXml.ForeColor = Color.FromArgb(36, 48, 63);
+            btnSaveXml.Margin = new Padding(0, 0, 6, 2);
+            btnSaveXml.FlatAppearance.BorderColor = Color.FromArgb(200, 208, 218);
+            btnSaveXml.Click += BtnSaveXml_Click;
+            grpXmlFlow.Controls.Add(btnSaveXml);
+            grpXmlLabel = new Label();
+            grpXmlLabel.Dock = DockStyle.Bottom;
+            grpXmlLabel.Text = "信息模型 XML";
+            grpXmlLabel.TextAlign = ContentAlignment.MiddleCenter;
+            grpXmlLabel.ForeColor = Color.FromArgb(90, 100, 112);
+            grpXmlLabel.Height = 20;
+            grpXml.Controls.AddRange(new Control[] { grpXmlFlow, grpXmlLabel });
+            grpNdd = new Panel();
+            grpNdd.Size = new Size(205, 106);
+            grpNdd.Margin = new Padding(0, 0, 10, 0);
+            grpNddFlow = new FlowLayoutPanel();
+            grpNddFlow.Dock = DockStyle.Fill;
+            grpNddFlow.FlowDirection = FlowDirection.LeftToRight;
+            grpNddFlow.WrapContents = true;
+            grpNddFlow.Padding = new Padding(2, 2, 2, 0);
+            btnGenNdd = new Button();
+            btnGenNdd.Text = "生成NDD";
+            btnGenNdd.Size = new Size(92, 36);
+            btnGenNdd.FlatStyle = FlatStyle.Flat;
+            btnGenNdd.BackColor = Color.FromArgb(244, 248, 252);
+            btnGenNdd.ForeColor = Color.FromArgb(36, 48, 63);
+            btnGenNdd.Margin = new Padding(0, 0, 6, 2);
+            btnGenNdd.FlatAppearance.BorderColor = Color.FromArgb(200, 208, 218);
+            btnGenNdd.Click += BtnGenNdd_Click;
+            grpNddFlow.Controls.Add(btnGenNdd);
+            btnSaveNdd = new Button();
+            btnSaveNdd.Text = "保存NDD";
+            btnSaveNdd.Size = new Size(92, 36);
+            btnSaveNdd.FlatStyle = FlatStyle.Flat;
+            btnSaveNdd.BackColor = Color.FromArgb(244, 248, 252);
+            btnSaveNdd.ForeColor = Color.FromArgb(36, 48, 63);
+            btnSaveNdd.Margin = new Padding(0, 0, 6, 2);
+            btnSaveNdd.FlatAppearance.BorderColor = Color.FromArgb(200, 208, 218);
+            btnSaveNdd.Click += BtnSaveNdd_Click;
+            grpNddFlow.Controls.Add(btnSaveNdd);
+            grpNddLabel = new Label();
+            grpNddLabel.Dock = DockStyle.Bottom;
+            grpNddLabel.Text = "描述文件 NDD";
+            grpNddLabel.TextAlign = ContentAlignment.MiddleCenter;
+            grpNddLabel.ForeColor = Color.FromArgb(90, 100, 112);
+            grpNddLabel.Height = 20;
+            grpNdd.Controls.AddRange(new Control[] { grpNddFlow, grpNddLabel });
+
+            // 工作表组
+            this.sheetPanel.Size = new Size(200, 106);
+            this.sheetPanel.Margin = new Padding(0, 0, 10, 0);
+            this.sheetFlow.Dock = DockStyle.Fill;
+            this.sheetFlow.Padding = new Padding(4, 8, 0, 0);
+            this.sheets.Width = 186;
+            this.sheets.DropDownStyle = ComboBoxStyle.DropDownList;
+            this.sheetFlow.Controls.Add(this.sheets);
+            this.sheetLabel.Dock = DockStyle.Bottom;
+            this.sheetLabel.Text = "工作表";
+            this.sheetLabel.TextAlign = ContentAlignment.MiddleCenter;
+            this.sheetLabel.ForeColor = Color.FromArgb(90, 100, 112);
+            this.sheetLabel.Height = 20;
+            this.sheetPanel.Controls.AddRange(new Control[] { this.sheetFlow, this.sheetLabel });
+            toolbar.Controls.Add(grpSource);
+            toolbar.Controls.Add(grpXml);
+            toolbar.Controls.Add(grpNdd);
+            this.toolbar.Controls.Add(this.sheetPanel);
+            this.root.Controls.Add(this.toolbar, 0, 0);
+            // sourceRow
+            this.sourceRow.Dock = DockStyle.Fill;
+            this.sourceRow.FlowDirection = FlowDirection.LeftToRight;
+            this.sourceRow.WrapContents = false;
+            this.sourceRow.Padding = new Padding(2, 8, 0, 0);
+            this.lblSource.Text = "源文件:";
+            this.lblSource.Width = 62;
+            this.source.Width = 880;
+            this.source.ReadOnly = true;
+            this.source.BackColor = Color.White;
+            this.sourceRow.Controls.AddRange(new Control[] { this.lblSource, this.source });
+            this.root.Controls.Add(this.sourceRow, 0, 1);
+            // resultArea
+            this.resultArea.Dock = DockStyle.Fill;
+            this.resultArea.ColumnCount = 2;
+            this.resultArea.RowCount = 1;
+            this.resultArea.BackColor = Color.FromArgb(248, 250, 252);
+            this.resultArea.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 280));
+            this.resultArea.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
+            this.guide.Dock = DockStyle.Fill;
+            this.guide.Padding = new Padding(12);
+            this.guide.BackColor = Color.White;
+            this.guide.Text = "操作步骤\n\n1. 浏览选择 Excel 模板，或在「工作表」中选择已载入的表。\n\n2. 点「生成XML」在右侧预览结果。\n\n3. 点「保存XML」保存到文件。\n\n4. 点「生成NDD」编译为二进制设备描述文件，再点「保存NDD」。\n\n当前已载入内置示例模板，可直接试用全部按钮。";
+            this.result.Text = "生成结果";
+            this.result.Dock = DockStyle.Fill;
+            this.result.Padding = new Padding(8);
+            this.preview.Dock = DockStyle.Fill;
+            this.preview.Multiline = true;
+            this.preview.ReadOnly = true;
+            this.preview.ScrollBars = ScrollBars.Both;
+            this.preview.BackColor = Color.White;
+            this.preview.Font = new Font("Consolas", 9F);
+            this.result.Controls.Add(this.preview);
+            this.resultArea.Controls.Add(this.guide, 0, 0);
+            this.resultArea.Controls.Add(this.result, 1, 0);
+            this.root.Controls.Add(this.resultArea, 0, 2);
+            // status
+            this.status.Dock = DockStyle.Bottom;
+            this.status.Items.Add(this.statusLabel);
+            // form
+            this.AutoScaleDimensions = new SizeF(120F, 120F);
+            this.AutoScaleMode = AutoScaleMode.Dpi;
+            this.ClientSize = new Size(1100, 720);
+            this.Controls.AddRange(new Control[] { this.status, this.root });
+            this.StartPosition = FormStartPosition.CenterScreen;
+            this.Font = new Font("Microsoft YaHei UI", 9F);
+            this.BackColor = Color.FromArgb(248, 250, 252);
+            this.Text = "生成信息模型 - KLReader";
+            this.Name = "ModelGenerateForm";
+            this.root.SendToBack();
+            this.root.ResumeLayout(false);
+            this.ResumeLayout(false);
+        }
+        #endregion
+
+        private Panel grpSource;
+        private FlowLayoutPanel grpSourceFlow;
+        private Label grpSourceLabel;
+        private Button btnBrowse;
+        private Button btnTemplate;
+        private Panel grpXml;
+        private FlowLayoutPanel grpXmlFlow;
+        private Label grpXmlLabel;
+        private Button btnGenXml;
+        private Button btnSaveXml;
+        private Panel grpNdd;
+        private FlowLayoutPanel grpNddFlow;
+        private Label grpNddLabel;
+        private Button btnGenNdd;
+        private Button btnSaveNdd;
+        private TableLayoutPanel root;
+        private FlowLayoutPanel toolbar;
+        private Panel sheetPanel;
+        private FlowLayoutPanel sheetFlow;
+        private ComboBox sheets;
+        private Label sheetLabel;
+        private FlowLayoutPanel sourceRow;
+        private Label lblSource;
+        private TextBox source;
+        private TableLayoutPanel resultArea;
+        private Label guide;
+        private GroupBox result;
+        private TextBox preview;
+        private StatusStrip status;
+        private ToolStripStatusLabel statusLabel;
+
+    }
+}
